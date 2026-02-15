@@ -1,0 +1,2 @@
+pub mod donation_history_admin_repository_errors;
+pub mod donation_history_service_errors;
